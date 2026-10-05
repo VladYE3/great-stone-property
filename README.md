@@ -18,6 +18,23 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
+## News feed
+
+The home page and `/news` fetch the latest news from `https://industrialpark.by/`
+on the server, with an eight-second timeout. If the source is unreachable or its
+news markup cannot be parsed, they use the saved `public/news.json` snapshot.
+This snapshot is not a live update: its dates remain unchanged until the source
+is available again or the snapshot is replaced.
+
+Snapshot cards use bundled park photos instead of requesting images from the
+unavailable source. Live news images also fall back to a bundled park photo if
+loading fails. If that photo fails too, the card displays an unavailable message.
+Source, snapshot and image failures are logged with a `[news]` prefix.
+
+If updates stop, check that the server can access `https://industrialpark.by/`
+over HTTPS. Next.js also needs this access to optimize remote news images;
+an upstream timeout results in a `504` response from `/_next/image`.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

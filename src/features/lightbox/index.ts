@@ -1,0 +1,1 @@
+export { LightboxGallery } from "./ui/LightboxGallery";
