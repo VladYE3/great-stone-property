@@ -3,6 +3,7 @@ import "./globals.css";
 import { Inter } from "next/font/google";
 import { AiAssistant } from "@/features/ai-assistant";
 import { AutoTranslate } from "@/shared/i18n";
+import { MapDialogHost } from "@/widgets/map-card";
 
 const inter = Inter({ subsets: ["latin", "cyrillic"], display: "swap", variable: "--font-inter" });
 
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="ru" className={inter.variable}>
-      <body><AutoTranslate><div className="route-content-enter">{children}</div><AiAssistant /></AutoTranslate></body>
+      <body><AutoTranslate><div className="route-content-enter">{children}</div><AiAssistant /><MapDialogHost /></AutoTranslate></body>
     </html>
   );
 }

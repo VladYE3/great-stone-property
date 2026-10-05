@@ -1,1 +1,1 @@
-export { MapCard, MapOpenButton } from "./ui/MapCard";
+export { MapCard, MapDialogHost, MapOpenButton } from "./ui/MapCard";
