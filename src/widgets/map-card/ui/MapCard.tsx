@@ -51,5 +51,5 @@ export function MapDialogHost() {
 }
 
 export function MapOpenButton({ className = "map-cta", icon = "arrow" }: { className?: string; icon?: "arrow" | "pin" }) {
-  return <button className={className} type="button" onClick={() => window.dispatchEvent(new Event("gp-map-open"))}>Показать на карте {icon === "pin" ? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="2.5" /></svg> : <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>}</button>;
+  return <button className={className} type="button" onClick={() => window.dispatchEvent(new Event("gp-map-open"))}>{icon === "pin" && <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="2.5" /></svg>}Показать на карте{icon === "arrow" && <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>}</button>;
 }
