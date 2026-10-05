@@ -12,7 +12,7 @@ export function SiteFooter() {
           <span><strong>{siteConfig.name}</strong><small>{siteConfig.description}</small></span>
         </Link>
         <p>Специализированная эксплуатирующая организация по обслуживанию всей инфраструктуры и иных объектов Китайско-Белорусского индустриального парка «Великий камень».</p>
-        <div className="footer-address"><strong>Адрес</strong><p>222210, Беларусь, Минская область,<br />Смолевичский р-н, Китайско-Белорусский<br />индустриальный парк «Великий камень»,<br />пр-т Пекинский, 18</p><MapOpenButton className="footer-map-link" /></div>
+        <div className="footer-address"><strong>Адрес</strong><p>222210, Беларусь, Минская область,<br />Смолевичский р-н, Китайско-Белорусский<br />индустриальный парк «Великий камень»,<br />пр-т Пекинский, 18</p><MapOpenButton className="footer-map-link" icon="pin" /></div>
       </div>
       <nav className="footer-column" aria-label="Разделы сайта">
         <h2>Разделы</h2>
